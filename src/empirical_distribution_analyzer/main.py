@@ -1,6 +1,6 @@
-# src/base_python_project/main.py
-
+from empirical_distribution_analyzer.distribution_generator import DistributionGenerator
 
 def run() -> None:
-    """Core application logic."""
-    print("Hello from base-python-project!")
+    gen = DistributionGenerator()
+    unif = gen.uniform()
+    print(unif)
